@@ -1,0 +1,147 @@
+/* Reset e Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFFFFF;; /* Fundo externo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Mulish', sans-serif;
+}
+
+/* Container Principal (Baseado nos seus dados) */
+.container {
+    width: 1280px;
+    height: 720px;
+    background: #FFFFFF;
+    /* Gradiente solicitado no fundo */
+    background: linear-gradient(180deg, rgba(227, 255, 248, 0) 82.08%, rgba(227, 255, 248, 0.38) 100%);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0px 4px 4px 0px #00000040; /* Sombra projetada */
+}
+
+/* Header */
+.main-header {
+    position: absolute;
+    width: 1005px;
+    height: 23px;
+    top: 65px;
+    left: 122px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1F1534; /* Cor solicitada */
+}
+
+.logo span {
+    color: #89C5BB;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #1F1534;
+    margin-left: 40px;
+    font-size: 18px;
+    opacity: 0.5;
+    transition: 0.3s;
+}
+
+.menu a.active, .menu a:hover {
+    opacity: 1;
+    font-weight: 700;
+}
+
+/* Main Layout */
+.main-content {
+    position: absolute;
+    width: 1002px;
+    height: 332px;
+    top: 197px;
+    left: 119px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-size: 64px;
+    line-height: 1.1;
+    color: #1F1534;
+    margin-bottom: 30px;
+}
+
+.hero-text h1 span {
+    color: #89C5BB;
+}
+
+.hero-text p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    line-height: 28px;
+    color: #7D7987;
+    margin-bottom: 40px;
+}
+
+/* Botão WhatsApp */
+.btn-whatsapp {
+    /* Ativa o Flexbox para alinhar ícone e texto na mesma linha */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; /* Cria o espaço exato entre o ícone e o texto */
+
+    /* Dimensões e Cores conforme o projeto */
+    width: 200px;
+    height: 50px;
+    background-color: #69B99D; /* Verde do projeto */
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 4px;
+    
+    /* Sombra projetada conforme especificações */
+    box-shadow: 0px 4px 4px 0px #00000040;
+    transition: background 0.3s;
+}
+
+/* Ajuste do tamanho da Logo dentro do botão */
+.btn-whatsapp img {
+    width: 24px; 
+    height: 24px;
+    /* Se a sua imagem for preta, este filtro a deixa branca: */
+    filter: brightness(0) invert(1);
+}
+
+/* Efeito de passar o mouse */
+.btn-whatsapp:hover {
+    background-color: #5aa38a;
+}
+
+/* Imagem da Ilustração */
+.hero-image img {
+    width: 550px;
+    height: auto;
+}
+
+/* Footer Layout */
+.footer-layout {
+    position: absolute;
+    width: 592px;
+    height: 28px;
+    top: 662px;
+    left: 344px;
+    text-align: center;
+    font-size: 14px;
+    color: #1F1534;
+}
